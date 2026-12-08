@@ -1,13 +1,18 @@
-# Problem Hook & Value Proposition (Module 1)
+# Problem Hook & Value Proposition, Module 1
 
-## Responses
-- **Chosen path, which scenario are you committing to? (StreamLine or RouteLogic, or your own):** StreamLine
-- **Strategic crisis, based on the brief, if the company does nothing for 12 months, what happens to its market position?:** We could risk users more users churning. "win back" segments tells me that users have been lost as a consequence as stale engagement.  For the market postition, standing still could mean allowing a competitor to win our users over with a more engaging experience. If engagement is not strong, the moat is not strong. Switching cost goes down.
-- **Moment of misery, what is the user likely doing outside the product (Google, spreadsheets, a competitor) because your tool isn’t serving them?:** The user is likely distrubuting their attention spend across multiple platforms. They probably did not suddenly start streaming less -- especially in terms of an observed trend.
-- **Problem hook, summarize the business risk and user pain into one urgent sentence.:** If we don't improve user engagement, we could risk loosing our users to a superior experience elsewhere considering the hyper-competitive landscape.
-- **Value proposition, based on the proposed initiative (Spotlight or Velocity), what is the new value and why is it urgent to launch now?:** With curated streaming, we'll deliver a more personalized experience that wins user preference on a regular basis, therefore protecting churn and driving stronger loyalty.
+- **Scenario:** StreamLine Spotlight (B2C)
 
-## Cold-read your own hook
-- **Is the business risk high enough to justify a new initiative, a high-stakes threat, or a minor inconvenience?:** _(not filled in)_
-- **Is the moment of misery a systemic problem or just an edge case?:** _(not filled in)_
-- **Does the value proposition actually remove the obstacle you identified, or is it a generic feature?:** _(not filled in)_
+## Strategic crisis
+If the company does nothing for 12 months, it risks losing user to competitors that could win their loyalty, making it very hard to overcome switching costs later. Plateauing engagement could likely be the indication of declining engagement and churn given how competitive the streaming landscape is
+
+## Moment of misery
+The user is currently forced to search youtube for more satisfactory ways to consume media content or pass time.
+
+## Problem hook
+We must solve fading engagement by earning user attention and engagement with a content curation initiative that feels superior to alternative platforms
+
+## Value proposition
+For The young professional , we will offer curated experiences for low-lift, high-quality satisfaction because earning engagement in a short amount of time is imperative in our market today--and likely even more in the near-term future.
+
+## Cold-read self-review
+The moment of misery is a systemic issue as fading engagement in a highly competitive landscape means that users are likely turning elsewhere, at least a fraction of the time, and that the risk is likely to deepen over time if not addressed.
